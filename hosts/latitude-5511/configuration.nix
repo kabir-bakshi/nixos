@@ -21,7 +21,7 @@
   # nixpkgs.overlays = [ inputs.affinity-nix.overlays.default ];
 
   environment.systemPackages = with pkgs; [
-      firefox-bin
+      brave-origin
       dosbox
       stow
 
