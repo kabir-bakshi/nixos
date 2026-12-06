@@ -3,8 +3,8 @@
     kabir = {
       isNormalUser = true;
       description = "Kabir Bakshi";
-      group = "users";
-      extraGroups = [ "wheel" "networkmanager" "input" "uinput" ]; # uinput is for sunshine
+      group = "wheel";
+      extraGroups = [ "users" "networkmanager" "input" "uinput" ]; # uinput is for sunshine
     };
     /*
     krishna = {

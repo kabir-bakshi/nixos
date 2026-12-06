@@ -18,6 +18,10 @@
 
   networking.hostName = "latitude-5511";
 
+  security.sudo.extraConfig = ''
+    Defaults pwfeedback
+  '';
+
   # nixpkgs.overlays = [ inputs.affinity-nix.overlays.default ];
 
   environment.systemPackages = with pkgs; [
