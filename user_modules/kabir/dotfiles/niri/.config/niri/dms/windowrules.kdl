@@ -1,0 +1,31 @@
+// DMS Window Rules - Managed by Dux Modular Shell
+// Do not edit manually - changes may be overwritten
+
+// @id=dms-floating-windows @name=DMS Floating Windows
+window-rule {
+    match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
+    open-floating true
+}
+
+// @id=wr_1794651350101654544 @name=dev.duxlabs.shell
+window-rule {
+    match app-id="^dev.duxlabs.shell$"
+    open-floating true
+}
+
+// @id=wr_1794740740343921144 @name=dev.duxlabs.files
+window-rule {
+    match app-id="^dev.duxlabs.files$"
+}
+
+// @id=wr_1795278185177083534 @name=brave-origin
+window-rule {
+    match app-id="^brave-origin$"
+    geometry-corner-radius 0
+}
+
+// @id=dms-window-opaque @name=DMS Window Opaque
+window-rule {
+    match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
+    opacity 1.00
+}
