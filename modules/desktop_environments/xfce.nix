@@ -3,12 +3,15 @@
   services.xserver = {
     enable = true;
     
-    desktopManager = {
-      # xterm.emable = false;
-      xfce.enable = true;
+    desktopManager.xfce = {
+      enable = true;
+      enableWaylandSession = true;
+    # Optional: defaults to `labwc --startup` if left empty
+      waylandSessionCompositor = "wayfire";
     };
   };
 
+  services.displayManager.ly.enable = true;
   services.displayManager.defaultSession = "xfce";
 
   programs.thunar.plugins = with pkgs; [

@@ -1,4 +1,5 @@
 { config, pkgs, lib, inputs, ... }: {
+  hardware.graphics.enable = true;
   programs.niri.enable = true;
   # services.displayManager.ly.enable = true;
   
