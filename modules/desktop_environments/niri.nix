@@ -44,6 +44,10 @@
 
   programs.dux-files.enable = true;
   programs.dux-files.systemd.enable = true;
+  services.udisks2.enable = true;
+  services.udisks2.package = pkgs.udisks;
+  services.udisks2.mountOnMedia = true;
+
 
   # NixOS otherwise injects a stripped PATH via Environment= on the niri.service
   # unit which shadows the imported user-manager PATH. Disabling the default
