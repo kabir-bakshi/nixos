@@ -316,7 +316,7 @@
       "harmony": 0.5
     },
     "light": {
-      "baseTheme": "github_light",
+      "baseTheme": "gruvbox_light",
       "harmony": 0.5
     }
   },
@@ -630,14 +630,14 @@
   "barInsetPaddingSyncAll": true,
   "barInsetPaddingShared": -1,
   "matugenSeedColor": "",
-  "syncModeWithPortal": false,
+  "syncModeWithPortal": true,
   "terminalOpacity": 100,
   "matugenTemplateGtk": true,
   "matugenTemplateZed": false,
   "matugenTemplateEmacs": false,
   "matugenTemplateDgop": false,
   "matugenTemplateVscode": false,
-  "matugenTemplateKcolorscheme": false,
+  "matugenTemplateKcolorscheme": true,
   "matugenTemplateWezterm": false,
   "useAutoLocation": true,
   "fontFamily": "Montserrat",
@@ -645,5 +645,7 @@
   "displayFontFamily": "Montserrat",
   "motionDuration": 0,
   "controlCenterColumns": 8,
-  "displayProfileAutoSelect": false
+  "displayProfileAutoSelect": false,
+  "matugenChromiumPolicy": true,
+  "darkSurfaceStyle": "standard"
 }
