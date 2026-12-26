@@ -2,7 +2,7 @@
   "dmsWindowsFloatingSeeded": [
     "niri"
   ],
-  "configVersion": 42,
+  "configVersion": 52,
   "interfaceStyle": "expressive",
   "density": "comfortable",
   "blurBorderEnabled": false,
@@ -31,12 +31,30 @@
         "workspaceSwitcher",
         "focusedWindow",
         {
-          "id": "cpuUsage",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "cpuTemp",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "temp"
+              ]
+            }
+          ]
         }
       ],
       "centerWidgets": [
@@ -53,7 +71,8 @@
         {
           "id": "battery",
           "enabled": true,
-          "batteryStyle": "solid"
+          "batteryStyle": "solid",
+          "batteryDirection": "horizontal"
         },
         {
           "id": "clock",
@@ -77,12 +96,12 @@
       "attachToScreenEdge": true,
       "followInterfaceStyle": false,
       "transparency": 1,
-      "surfaceColor": "default",
+      "surfaceColor": "schh",
       "surfaceCustomColor": "#6750A4",
       "widgetFollowInterfaceStyle": false,
       "widgetTransparency": 0.68,
       "squareCorners": false,
-      "noBackground": false,
+      "noBackground": true,
       "widgetStyle": "pills",
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
@@ -157,7 +176,8 @@
         {
           "id": "battery",
           "enabled": true,
-          "batteryStyle": "solid"
+          "batteryStyle": "solid",
+          "batteryDirection": "horizontal"
         },
         {
           "id": "clock",
@@ -191,7 +211,7 @@
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 8,
-      "batteryColorMode": "theme",
+      "batteryColorMode": "lowcharging",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
@@ -325,10 +345,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": false,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "circle",
@@ -593,7 +615,6 @@
   ],
   "mouseAccelProfile": "adaptive",
   "displayNameMode": "model",
-  "animationDuration": 250,
   "batteryChargeLimit": 100,
   "batteryScaleToChargeLimit": false,
   "batteryProfileName": "0",
@@ -618,5 +639,11 @@
   "matugenTemplateVscode": false,
   "matugenTemplateKcolorscheme": false,
   "matugenTemplateWezterm": false,
-  "useAutoLocation": true
+  "useAutoLocation": true,
+  "fontFamily": "Montserrat",
+  "monoFontFamily": "IntoneMono Nerd Font Mono",
+  "displayFontFamily": "Montserrat",
+  "motionDuration": 0,
+  "controlCenterColumns": 8,
+  "displayProfileAutoSelect": false
 }
