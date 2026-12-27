@@ -1,7 +1,5 @@
 { pkgs, inputs, ... }: {
   environment.systemPackages = with pkgs; [
-      faba-mono-icons
-
     # AUDIO
       easyeffects
       # pavucontrol
@@ -17,6 +15,7 @@
 
     # BOOT & Disk
       gparted
+      tree
       # efibootmgr
       # ntfs3g
 

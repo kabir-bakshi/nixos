@@ -16,6 +16,7 @@ window-rule {
 // @id=wr_1794740740343921144 @name=dev.duxlabs.files
 window-rule {
     match app-id="^dev.duxlabs.files$"
+    default-column-width { proportion 0.7; }
 }
 
 // @id=wr_1795278185177083534 @name=brave-origin
@@ -34,6 +35,17 @@ window-rule {
     background-effect {
         blur true
         noise 0.4
+    }
+}
+
+// @id=wr_1798391699115908436 @name=kitty
+window-rule {
+    match app-id="^kitty$"
+    default-column-width { proportion 0.7; }
+    background-effect {
+        blur true
+        noise 0.4
+        saturation 1
     }
 }
 

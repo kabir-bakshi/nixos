@@ -65,6 +65,6 @@
     brightnessctl
 
     eog
-    alacritty
+    kitty
   ];
 }

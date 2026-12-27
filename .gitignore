@@ -1,2 +1,3 @@
 **/hardware-configuration.nix
-user_modules/kabir/dotfiles/dms/.config/dms/plugins/.repos/
+user_modules/kabir/dotfiles/dms/.config/dms/plugins/*
+

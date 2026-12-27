@@ -276,7 +276,7 @@
         ],
         "fontFamily": "Montserrat ExtraLight",
         "weight": 400,
-        "showDigitalSeconds": true,
+        "showDigitalSeconds": false,
         "twoTone": false,
         "italic": false,
         "rounded": true
@@ -647,5 +647,7 @@
   "controlCenterColumns": 8,
   "displayProfileAutoSelect": false,
   "matugenChromiumPolicy": true,
-  "darkSurfaceStyle": "standard"
+  "darkSurfaceStyle": "standard",
+  "calendarBackend": "auto",
+  "matugenTemplateKitty": true
 }
