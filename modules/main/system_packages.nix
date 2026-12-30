@@ -12,6 +12,7 @@
 
       neovim
       git
+      localsend
 
     # BOOT & Disk
       gparted
@@ -36,5 +37,6 @@
     nerd-fonts.intone-mono
 
     montserrat
+    texlivePackages.archivo
   ];
 }

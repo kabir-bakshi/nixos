@@ -5,7 +5,7 @@
     ./hardware-configuration.nix
 
     ./../../modules/main/boot_systemd.nix
-    # ./../../modules/main/flatpak.nix
+    ./../../modules/main/flatpak.nix
     ./../../modules/main/time.nix
     ./../../modules/desktop_environments/niri.nix
     # ./../../modules/desktop_environments/xfce.nix

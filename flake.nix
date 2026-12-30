@@ -59,13 +59,13 @@
         specialArgs = { inherit inputs; };
 
         modules = [
-	  ./modules
+	      ./modules
           ./hosts/latitude-5511/configuration.nix
-          
+
           inputs.nix-flatpak.nixosModules.nix-flatpak
           inputs.dank-greeter.nixosModules.default
 
-	  inputs.home-manager.nixosModules.home-manager {
+          inputs.home-manager.nixosModules.home-manager {
             home-manager = {
               useGlobalPkgs = true;
               useUserPackages = true;
